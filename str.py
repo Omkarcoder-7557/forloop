@@ -1,0 +1,5 @@
+#WRITE A PYTHON PROGRAM WHICH WILL PRINT STRING IN ALL DIRECTION BY USING FOR LOOP
+s="PYTHON"
+print("first logic")
+for val in s:
+    print(val)
